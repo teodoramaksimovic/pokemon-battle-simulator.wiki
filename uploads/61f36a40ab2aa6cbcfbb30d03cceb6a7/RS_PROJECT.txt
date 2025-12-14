@@ -1,0 +1,128 @@
+RS PROJECT - POKEMON BATTLE SIMULATOR
+_______
+
+Things decided - PLAYSTYLE/modes - PvP only, we try to add PvE as well if enough time.
+  -- PvP - separate apps 
+  -- PvE - mode if enough time, practice mode 
+_______
+
+Game Flow: 
+
+main scenes:
+
+main menu   -->    poke select   -->     battle screen    
+--start            --pick poke           --fight
+--enter name       --pick moves?         --change poke?
+--quit             --start battle        --battle end popup  --> click OK --> main menu
+
+
+_______
+
+Main menu:
+
+For now as plain as possible, simple UI, simple options
+
+- start button -- takes you to the champ select screen
+- name         -- names of the players for pvp
+- quit button  -- closes app
+
+-- optional is to have like options:
+
+- difficulty -- If we proceed with cpu opponent -- adjust difficulty -- if enough time
+- sound      -- mute/unmute/volume
+
+_______
+
+Poke select:
+
+Essentially, a screen which provides a list of champs and their moves.
+
+- drop down list of champions 
+- poke picture
+- poke type
+- poke moves -- 4 moves for fighting
+- start/fight button 
+
+-- optional:
+
+- show their stats - if enough time, we can choose to show their stats (hp spd atk def spatk spdef) 
+     -- nice to have: show stats as pie chart 
+- choose moves -- if enough time, we can make user a list of available moves to choose from instead of predefined ones
+     -- dropdown list where he selects 4 moves 
+     -- discuss - if preassigned moves - no need to show 'move power' - if we do choose -> might be ok to show - single component
+
+-- Keep in mind that here should be two approaches to screen depending on decision of PLAYSTYLE/modes
+     -- PvP - both respectively choose their champ
+          -- indicator that the other has chosen/waiting?
+               -- do we want timer to limit second one after first chose?                    
+     -- PvE - just pick and hit start  - low priority 
+
+______
+
+Battle screen:
+
+Main place of action, choose moves, fight, declare winner.
+
+- Display  part for both champs to show + space between for move animations
+- UI for moves
+- UI for text - dmg preview etc.
+- popup for "WINNER IS" 
+
+-- Depending on PLAYSTYLE/modes:
+     -- PvP - both choose atks separately  
+	        -- indicator + timer same as above -- higher priority on timer here than champ select
+
+______
+
+Classes: 
+
+Champ (Pokémon) -- would go with factory pattern 
+ - name
+ - type
+ - stats - hp, atk, spAtk, def, spDef, spd
+ - moves 
+ - behavior -> useMove()
+            -> updateHp()
+            -> updateBuff() - on hp, atk, spAtk, def, spDef, spd
+ -- status/condition? 
+
+
+Types
+ - typeName(s) -- consider dual typings - bit more work but classy touch
+ - good effectiveness
+ - bad effectiveness 
+
+Moves
+ - name
+ - power 
+ - type (type of move (i.e. fire) and whether champ should use atk or spatk)
+ -- effect/condition? 
+
+_____
+
+UI - and navigation
+ - keyboard or mouse
+
+_____
+
+Helpers 
+ - damage calculator helpers - main one
+ - json parsers for list for adding pokemons/moves/types etc -- from 3 to 151 to all 
+     -- would need to parse all pictures as well
+
+_____
+
+Server -
+ - enable both players to communicate with srv respectivelly
+ - during match - keep the match state and info
+_____
+
+Intend to keep FE pure FE, minimum calculations, only represent what you recieve
+Full math and calc on srv, then only send necessary data to FE
+
+Alwayss keep an eye on scalability! -> we build 1v1, 1 champ each -> go with 1v1 3 or 6 champs each -> go 2v2 6 champs each
+
+_____
+
+ 
+
