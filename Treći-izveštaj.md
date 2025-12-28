@@ -36,6 +36,8 @@ Plan za sledeću nedelju:
 
 Urađeno ove nedelje:
 
+• Implementiran popup prozor na kraju partije koji obaveštava korisnika o ishodu i vraća ga na početni ekran
+
 • Izrada dijagrama slučajeva upotrebe, dijagrama sekvenci i klasnih dijagrama
 
 Plan za sledeću nedelju:
