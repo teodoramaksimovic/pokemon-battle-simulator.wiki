@@ -1,4 +1,4 @@
-# Treći izveštaj (22.12. - 28.12)
+# Treći izveštaj (22.12. - 28.12.)
 
 #### 
 
@@ -22,8 +22,6 @@ Plan za sledeću nedelju:
 
 • Nastavak rada na projektu
 
- 
-
 #### Ana Vidakovic 129/2022
 
 Urađeno ove nedelje:
@@ -43,8 +41,6 @@ Urađeno ove nedelje:
 Plan za sledeću nedelju:
 
 • Nastavak rada na projektu
-
-#### 
 
 #### Kristina Milenković 142/2022
 
