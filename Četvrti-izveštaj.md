@@ -56,7 +56,7 @@ Plan za sledeću nedelju:
 
 Urađeno ove nedelje:
 
-• Završena HTP strana i povezana sa početnim ekranom
+• Završena celokupna HowToPlay strana i povezana sa početnim ekranom
 
 Plan za sledeću nedelju:
 
