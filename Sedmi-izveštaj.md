@@ -1,10 +1,10 @@
-# Šesti izveštaj (19.1. - 25.1.)
+# Sedmi izveštaj (26.1. - 1.2.)
 
 ### Luka Sokolov 473/2017
 
 Urađeno ove nedelje:
 
-• Dopunjavanje podataka sa servera za turn result i switch 
+• Dopunjavanje podataka sa servera za turn result i switch
 
 • Rad na Move klasi
 
@@ -56,7 +56,7 @@ Plan za sledeću nedelju:
 
 Urađeno ove nedelje:
 
-• Napisani testovi za StartMenu 
+• Napisani testovi za StartMenu
 
 • Napisani testovi za PokeSelect
 
@@ -68,7 +68,7 @@ Plan za sledeću nedelju:
 
 Urađeno ove nedelje:
 
-• Implementiran hover preview za listu pokemona na pokeSelect ekranu, sa prikazom imena i tipa pokemona 
+• Implementiran hover preview za listu pokemona na pokeSelect ekranu, sa prikazom imena i tipa pokemona
 
 • Dodato automatsko zatvaranje QBoxMessage kada bitka počinje
 
